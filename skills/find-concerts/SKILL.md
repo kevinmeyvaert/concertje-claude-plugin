@@ -28,6 +28,7 @@ Explicit user instructions take priority over this skill.
   countries. For genres, bio or related artists, call `concertje_get_artist` with an artist `id` from
   those results.
 - Price, on-sale or presale details for one show: `concertje_get_concert` with its `id`.
+- Doors, start or set times: the concert's `timing`, local time; null until the venue posts them.
 - `pagination.total` larger than the results: page with `offset` only when the user wants more. The
   `countries` in a result are the ones it searched; don't search those again.
 
