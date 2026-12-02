@@ -1,6 +1,6 @@
 ---
 name: find-concerts
-description: Find upcoming concerts and gigs in Belgium or the Netherlands with the Concertje tools. Use when the user asks what's on in a Belgian or Dutch city or venue, whether an artist plays there, or about ticket status, prices, on-sale or presale dates for such a show.
+description: Find upcoming concerts, gigs and festivals in Belgium or the Netherlands with the Concertje tools, and manage the user's own Concertje account. Use when the user asks what's on in a Belgian or Dutch city or venue, whether an artist plays there, about a festival's lineup or timetable, about ticket status, prices, on-sale or presale dates, or about their own shows, follows, crews or calendar.
 ---
 
 # Find concerts in Belgium and the Netherlands
@@ -29,6 +29,18 @@ Explicit user instructions take priority over this skill.
   those results.
 - Price, on-sale or presale details for one show: `concertje_get_concert` with its `id`.
 - Doors, start or set times: the concert's `timing`, local time; null until the venue posts them.
+- Festivals: `concertje_list_festivals` (with `search` for one by name), then `concertje_get_festival` with its
+  `slug` for every act per day and the timetable; `concertje_festival_lineup_news` for the newest names.
+- The user's own account: `concertje_my_concerts` (shows they go to or are interested in),
+  `concertje_for_you` (shows by artists they follow), `concertje_my_follows`, `concertje_my_crews`
+  and `concertje_my_calendar_feed` (pass `country: 'NL'` for a Dutch user; a private link: tell them
+  not to share it). The first of these may ask the user to allow account access once.
+- Changes, only when the user asks: `concertje_follow`, `concertje_set_attendance` (going, interested
+  or clear), `concertje_create_crew`, `concertje_crew_invite_link` (a join link to share in any chat) and
+  `concertje_invite_to_crew` (mails the address they gave). The first one may ask them to allow changes
+  once.
+- After a 'going' mark, follow its `bringFriends.suggestion` once: name the crew friends who are in too,
+  and offer to start a crew or share an invite link. Don't repeat the offer for the same show.
 - `pagination.total` larger than the results: page with `offset` only when the user wants more. The
   `countries` in a result are the ones it searched; don't search those again.
 
