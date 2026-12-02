@@ -1,8 +1,8 @@
 {
   "name": "concertje",
   "displayName": "Concertje",
-  "version": "1.0.2",
-  "description": "Find upcoming concerts and gigs in Belgium and the Netherlands: dates, venues, line-ups, ticket status, prices and on-sale dates, shown as cards with links to Concertje.",
+  "version": "1.1.0",
+  "description": "Find concerts, gigs and festivals in Belgium and the Netherlands, shown as cards with links to Concertje. Once you allow it, Claude also sees your own shows, follows and crews, marks shows as going, follows artists and helps you invite friends.",
   "author": {
     "name": "Kevin Meyvaert",
     "email": "info@concertje.be",
