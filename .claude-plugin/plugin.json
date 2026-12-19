@@ -2,7 +2,7 @@
   "name": "concertje",
   "displayName": "Concertje",
   "version": "1.1.0",
-  "description": "Find concerts, gigs and festivals in Belgium and the Netherlands, shown as cards with links to Concertje. Once you allow it, Claude also sees your own shows, follows and crews, marks shows as going, follows artists and helps you invite friends.",
+  "description": "Find concerts, gigs and festivals in Belgium and the Netherlands, shown as cards with links to Concertje. Once you allow it, Claude also sees your own shows and follows, marks shows as going (which notifies your followers) and follows artists, venues and festivals.",
   "author": {
     "name": "Kevin Meyvaert",
     "email": "info@concertje.be",
